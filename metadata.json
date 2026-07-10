@@ -1,0 +1,6 @@
+{
+  "name": "Hydro Tracker",
+  "description": "Une application Android moderne de suivi d'hydratation avec Jetpack Compose, un thème sombre et des accents turquoise.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
